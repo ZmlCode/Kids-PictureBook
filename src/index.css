@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-cartoon: "ZCOOL KuaiLe", cursive;
+  --font-sans: "Noto Sans SC", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#FFF9F0] text-[#5D4037];
+  }
+}
+
+.cartoon-card {
+  @apply bg-white border-4 border-[#FFD54F] rounded-[40px] shadow-[8px_8px_0px_0px_#FFD54F];
+}
+
+.cartoon-button {
+  @apply bg-[#FF7043] text-white border-b-4 border-[#D84315] rounded-full hover:bg-[#FF8A65] active:border-b-0 active:translate-y-1 transition-all;
+}
